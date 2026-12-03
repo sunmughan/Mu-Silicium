@@ -34,3 +34,11 @@ This Project focuses on Making ARM-Based Devices Boot Operating Systems like Win
 
 All code except drivers in `GPLDrivers` & `GPLApplications` & `GPLLibrary` directories are licensed under BSD-2-Clause. <br />
 GPL Drivers are licensed under `GPLv2` or later license.
+
+---
+
+## Maintainer
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
